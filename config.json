@@ -1,0 +1,5 @@
+{
+  "time_window_seconds": 300,
+  "failure_threshold": 10,
+  "username_threshold": 4
+}

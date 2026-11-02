@@ -1,0 +1,4 @@
+Nov  1 14:20:01 server sshd[101]: Accepted password for student from 192.0.2.20 port 5015 ssh2
+Nov  1 14:21:10 server sshd[102]: Failed password for student from 192.0.2.20 port 5016 ssh2
+Nov  1 14:21:20 server sshd[103]: Accepted password for student from 192.0.2.20 port 5017 ssh2
+Nov  1 14:23:00 server sshd[104]: Accepted publickey for developer from 198.51.100.8 port 5111 ssh2
